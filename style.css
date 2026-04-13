@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+    background: black;
+}
+
+/* 🌌 Animated Background */
+body::before {
+    content: "";
+    position: fixed;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, #ff4d6d, #000);
+    animation: rotateBg 20s linear infinite;
+}
+
+@keyframes rotateBg {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* 💎 Glass Card */
+.container {
+    position: relative;
+    z-index: 2;
+    backdrop-filter: blur(25px);
+    background: rgba(255,255,255,0.1);
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+    width: 350px;
+    color: white;
+    margin: 150px auto;
+    box-shadow: 0 0 50px rgba(255,0,100,0.8);
+    animation: zoomIn 1s ease;
+}
+
+/* ✨ Animation */
+@keyframes zoomIn {
+    from { transform: scale(0.5); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* 🔥 Neon Text */
+h2 {
+    text-shadow: 0 0 20px #ff4d6d;
+}
+
+/* 💖 Button */
+button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #ff4d6d, #ff758c);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 20px #ff4d6d;
+}
+
+button:hover {
+    transform: scale(1.15);
+}
+
+/* ❤️ Floating Hearts */
+.heart {
+    position: absolute;
+    color: red;
+    font-size: 20px;
+    animation: float 5s linear infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-600px); opacity: 0; }
+}
